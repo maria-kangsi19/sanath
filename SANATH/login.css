@@ -1,0 +1,73 @@
+form{
+    background-color: black;
+    height: 600px;
+    margin-top: 30px;
+    width: 35%;
+    border-radius: 5rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+*{
+    font-size: 1.2rem;
+}
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.login
+{
+    font-size: 1.8rem;
+    color: white;
+    align-self: center;
+}
+input
+{
+    width: 80%;
+    height: 40px;
+    border-radius: .5rem;
+    margin-left: 20px;
+    font-size: 1rem;
+}label{
+    margin-left: 20px;
+
+}
+a{
+    align-self: center;
+}
+.button
+{
+    width: 150px;
+    height: 50px;
+    border-radius: .5rem;
+    align-self: center;
+    margin-bottom: 20px;
+}
+.logo
+{
+    background-image: url("logo.PNG");
+    background-size: cover;
+    height: 150px;
+    width: 200px;
+    align-self: center;
+}
+hr{
+    background-color: white;
+   width: 90%;
+   height: .5px;
+      }
+i{
+    color: white;
+
+}
+.social
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    font-size: 1.7rem;
+}

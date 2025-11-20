@@ -1,0 +1,122 @@
+
+body{
+    background-color: rgb(239, 238, 238);
+  }
+  
+  
+  img{
+    height: 140px;
+    width: 200px;
+  }
+  .head
+  {
+   
+    height: 50px;
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  padding-bottom: 20px;
+    border-bottom: dotted rgb(0, 0, 0) 2px;
+  }
+  .nav
+  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 8vh;
+  }
+  #logo
+  {
+    background-image: url("logo.PNG");
+    height: 120px;
+    width: 160px;
+    background-size: cover;
+    margin-right: 65%;
+  border-radius: 3vmin;
+  }
+  
+  
+  a
+  {
+    font-size: 1.4rem;
+    
+    text-decoration: none;
+  }
+  
+  
+  .container {
+    width: 90vw;
+    margin: 20px auto;
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+  }
+
+ .profile-img {
+    width: 4vw;
+    height: 8vh;
+    background-color: #ccc;
+    border-radius: 50%;
+    margin-right: .8vw;
+  }
+  .post{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .post-img {
+    width: 28vw;
+
+    height: 40vh;
+    background-color: #ddd;
+    margin-top: 1vmin;
+  }
+
+.user{
+    display: flex;
+    justify-content:baseline ;
+    align-items: center;
+font-size: 2.7vmin;
+margin-bottom: 4vmin;
+margin-left: 3.2vmin;
+}
+.sanath
+{
+    height: 400px;
+    width: 100%;
+    background-color:rgb(239, 238, 238);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.footer
+{
+    height: 250px;
+    width: 100%;
+    color: #000000;
+    border-top: dotted rgb(0, 0, 0) 2px;
+    background-color: rgb(239, 238, 238);
+    font-size: 1.3rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.icon
+{
+    display: flex;
+    gap: 20px;
+}
+.logo
+{
+background-image: url("logo.PNG");
+    height: 140px;
+    width: 200px;
+    background-size: cover;
+    margin-left: 70px;
+border-radius: 3vmin;
+}
